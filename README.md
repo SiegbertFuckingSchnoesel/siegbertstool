@@ -1,12 +1,13 @@
 # ⚙ S!ΞGßΞЯTST00L 🔧 — private Werkstatt- und Fahrzeug-Wissensdatenbank
 
-**App:** https://sgbrtstl.schmapfel.app (Browser-Variante, kein App-Login — Schutz über Cloudflare Access)
+**App:** https://kfz.schmapfel.app (Browser-Variante, kein Login)
 **LAN/Host-Zugriff:** http://192.168.1.10:5100 (vollständiger Funktionsumfang inkl. OBD/Dongle)
+**Hinweis:** sgbrtstl.schmapfel.app hat noch Cloudflare Access davor; für login-freien Zugang kfz.schmapfel.app nutzen.
 
 **Zugriffsklassen (bewusst getrennt):**
 | Client | Zugang | OBD/Dongle |
 |---|---|---|
-| Browser über sgbrtstl.schmapfel.app | Cloudflare Access (E-Mail-OTP), kein App-Login | ❌ gesperrt (Host-Gate) |
+| Browser über kfz.schmapfel.app | kein Login | ❌ gesperrt (Host-Gate) |
 | Browser/Programm im LAN | direkt :5100 | ✅ |
 | Native Apps (spätere Wrapper) | X-KFZ-Host-Key | ✅ |
 | Worker | X-KFZ-Worker-Key | (nur Jobs) |
@@ -54,7 +55,7 @@ curl -s localhost:5100/api/health
 
 UI: http://192.168.1.10:5100 (LAN) bzw. über Tunnel (kfz.schmapfel.app).
 PWA installierbar (iOS/Android/Windows/macOS/Linux); Desktop-Wrapper via Tauri/Electron
-und iOS-Build über den xcode-MCP möglich (Struktur ist reine Web-App + REST/WS-API).
+und iOS-Build über den denis-xcode-MCP möglich (Struktur ist reine Web-App + REST/WS-API).
 
 ## Regeln
 1. Keys/Passwörter nur in `~/.config/kfz/kfz.env` (0600) — nie committen.
