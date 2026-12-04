@@ -1,0 +1,90 @@
+{
+  "_meta": {
+    "quelle": "Hersteller-Handbuecher/Wartungsdokumente (kuratiert) + proxyparts/motorcodes.de als Worker-Recherchequelle",
+    "hinweis": "Seed-Daten ohne Gewaehr. Worker-Workflow 'enginecode-research' ergaenzt automatisch.",
+    "note": "Fuellmengen/Freigaben je Motorcode — primäre Quelle fuer OelFinder, wenn keine HSN/TSN vorliegt"
+  },
+  "engines": [
+    {
+      "code": "N52B30", "brand": "BMW", "model": "325i/330i E90/E91/E60", "fuel": "Benzin",
+      "cylinders": 6, "displacement_cm3": 2996, "power_kw": [160, 190], "years": "2004-2011",
+      "fuellmengen": {
+        "motoroel": { "gesamt": 6.5, "mit_filter": 6.5, "viskositaet": "0W-30 / 5W-30", "drehmomente": { "oelablassschraube": "25 Nm", "oelfilterdeckel": "25 Nm" } },
+        "kuehlmittel_l": 11.0,
+        "kaeltemittel": { "typ": "R134a", "gramm": 590, "kompressoroel_ml": 180, "pag": "PAG 46" }
+      },
+      "oel_freigaben": ["BMW Longlife-01", "ACEA A3/B4"],
+      "besonderheiten": "Elektrische Wasserpumpe, VALVETRONIC, keine Drosselklappe im klassischen Sinn (aussen); Magnesium-Aluminium-Kurbelgehäuse"
+    },
+    {
+      "code": "M54B30", "brand": "BMW", "model": "330i E46/E39/E60", "fuel": "Benzin",
+      "cylinders": 6, "displacement_cm3": 2979, "power_kw": 170, "years": "2000-2006",
+      "fuellmengen": { "motoroel": { "gesamt": 6.5, "mit_filter": 6.5, "viskositaet": "5W-30 / 0W-30" }, "kuehlmittel_l": 10.5 },
+      "oel_freigaben": ["BMW Longlife-01", "ACEA A3/B3"],
+      "besonderheiten": "Kettenspanner/VANOS pruefen; Oelfilter patronenartig oben"
+    },
+    {
+      "code": "N53B30", "brand": "BMW", "model": "325i/330i E90 LCI", "fuel": "Benzin-Direkteinspritzer",
+      "cylinders": 6, "displacement_cm3": 2996, "power_kw": [140, 173, 190], "years": "2007-2013",
+      "fuellmengen": { "motoroel": { "gesamt": 6.5, "mit_filter": 6.5, "viskositaet": "5W-30" }, "kuehlmittel_l": 11.0 },
+      "oel_freigaben": ["BMW Longlife-01", "ACEA A3/B4"],
+      "besonderheiten": "HPI-Direkteinspritzung, Injektoren-Problemquelle (kurze Wege pruefen)"
+    },
+    {
+      "code": "N57D30", "brand": "BMW", "model": "325d/330d E90/F30", "fuel": "Diesel",
+      "cylinders": 6, "displacement_cm3": 2993, "power_kw": [150, 180, 205, 225], "years": "2008-2018",
+      "fuellmengen": { "motoroel": { "gesamt": 6.5, "mit_filter": 6.5, "viskositaet": "5W-30 C3" }, "kuehlmittel_l": 12.0 },
+      "oel_freigaben": ["BMW Longlife-04", "ACEA C3"],
+      "besonderheiten": "RUECK-System, AGR-Kühler pruefen"
+    },
+    {
+      "code": "M271.8", "brand": "Mercedes-Benz", "model": "C200/E200 W204/W212", "fuel": "Benzin",
+      "cylinders": 4, "displacement_cm3": 1796, "power_kw": 135, "years": "2007-2014",
+      "fuellmengen": { "motoroel": { "gesamt": 5.5, "mit_filter": 5.8, "viskositaet": "5W-30" }, "kuehlmittel_l": 8.5 },
+      "oel_freigaben": ["MB 229.5", "ACEA A3/B4"],
+      "besonderheiten": "Steuerkette dehnen (fruehe Baujahre), Kettenspanner pruefen"
+    },
+    {
+      "code": "OM651", "brand": "Mercedes-Benz", "model": "C220d/E220d", "fuel": "Diesel",
+      "cylinders": 4, "displacement_cm3": 2143, "power_kw": [125, 150, 170], "years": "2008-2018",
+      "fuellmengen": { "motoroel": { "gesamt": 6.5, "mit_filter": 6.5, "viskositaet": "5W-30 C3 (MB 229.52)" }, "kuehlmittel_l": 9.0 },
+      "oel_freigaben": ["MB 229.52", "ACEA C3"],
+      "besonderheiten": "Injektoren-Halter, RUECK; Delphi/Common-Rail pruefen"
+    },
+    {
+      "code": "CZDA", "brand": "VW", "model": "Golf VII 1.4 TSI", "fuel": "Benzin",
+      "cylinders": 4, "displacement_cm3": 1395, "power_kw": 92, "years": "2012-2020",
+      "fuellmengen": { "motoroel": { "gesamt": 4.0, "mit_filter": 4.0, "viskositaet": "5W-30/5W-40" }, "kuehlmittel_l": 6.5 },
+      "oel_freigaben": ["VW 504 00 / 507 00", "ACEA C3"],
+      "besonderheiten": "EA211, Zahnriemen (Wechselintervall pruefen, EA211: 'Lifetime' per MBV — Praxis prueft)"
+    },
+    {
+      "code": "CAGA", "brand": "Audi", "model": "A4 B8 2.0 TDI", "fuel": "Diesel",
+      "cylinders": 4, "displacement_cm3": 1968, "power_kw": 105, "years": "2008-2015",
+      "fuellmengen": { "motoroel": { "gesamt": 4.6, "mit_filter": 4.6, "viskositaet": "5W-30" }, "kuehlmittel_l": 7.0 },
+      "oel_freigaben": ["VW 507 00", "ACEA C3"],
+      "besonderheiten": "EA189/EA288 je MJ, Oelpumpe/Kettenrad BJ<2013 pruefen"
+    },
+    {
+      "code": "A14NET", "brand": "Opel", "model": "Astra J Meriva Mokka 1.4T", "fuel": "Benzin",
+      "cylinders": 4, "displacement_cm3": 1364, "power_kw": [88, 103, 106, 104], "years": "2010-2016",
+      "fuellmengen": { "motoroel": { "gesamt": 3.5, "mit_filter": 3.5, "viskositaet": "5W-30 dexos2" }, "kuehlmittel_l": 6.2 },
+      "oel_freigaben": ["GM dexos2", "ACEA C3"],
+      "besonderheiten": "Luftansaugung/Ladeluftkuehler-Wasser, Zundspulen pruefen"
+    },
+    {
+      "code": "B4204T", "brand": "Volvo", "model": "V40/S60 2.0T", "fuel": "Benzin",
+      "cylinders": 5, "displacement_cm3": 1999, "power_kw": [132, 157, 169], "years": "2013-2020",
+      "fuellmengen": { "motoroel": { "gesamt": 5.2, "mit_filter": 5.2, "viskositaet": "0W-20 VBS 4-2 (Je MJ!)" }, "kuehlmittel_l": 7.2 },
+      "oel_freigaben": ["Volvo VBS 4-2 / VCC RBS0-2AE 0W-20", "ACEA A5/B5"],
+      "besonderheiten": "Bensin-Direkteinspritzung; 0W-20 bei neueren MJ Pflicht (pruefen!)"
+    },
+    {
+      "code": "G4EA", "brand": "Hyundai/Kia", "model": "i30/Ceed 1.4/1.6", "fuel": "Benzin",
+      "cylinders": 4, "displacement_cm3": 1591, "power_kw": 90, "years": "2012-2018",
+      "fuellmengen": { "motoroel": { "gesamt": 3.6, "mit_filter": 3.6, "viskositaet": "5W-30 API SM/ACEA A5" }, "kuehlmittel_l": 6.2 },
+      "oel_freigaben": ["API SM", "ACEA A5/B5"],
+      "besonderheiten": "G4FC Familie; gutmuetig"
+    }
+  ]
+}

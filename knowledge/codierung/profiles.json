@@ -1,0 +1,52 @@
+{
+  "_meta": {
+    "quelle": "Kuratiert: typische Coding-Parameter (FDL-/Adaptionen, UDS 2E/31) — Erweiterung ueber openvci + Community-Datenbanken",
+    "prinzip": "Backup vor JEDEM Schreiben (API erzwingt Auto-Backup), Confirm-Pflicht, Restore jederzeit aus Backup moeglich.",
+    "sicherheit": "Aenderungen nie im Fahrbetrieb. Nach jedem Write: Funktionstest + Fehlerspeicher pruefen."
+  },
+  "profiles": [
+    {
+      "id": "e9x-video-in-fahren", "ecu": "CCC/CIC (Infotainment)", "hersteller": "BMW E90/E91",
+      "parameter": [
+        { "key": "video_in_bewegung", "typ": "FDL (Bin)", "werte": ["aktiv", "nicht_aktiv"], "default": "nicht_aktiv", "hinweis": "Videowiedergabe waehrend Fahrt (privat/Beifahrer-Betrieb verantworten)" },
+        { "key": "tv_format", "typ": "FDL (Text)", "werte": ["pal", "ntsc"], "default": "pal" }
+      ]
+    },
+    {
+      "id": "e9x-light", "ecu": "LSVM/AL (Licht)", "hersteller": "BMW E90/E91",
+      "parameter": [
+        { "key": "tagfahrtlicht_us", "typ": "Adaption", "werte": ["aktiv", "nicht_aktiv"], "default": "nicht_aktiv", "hinweis": "US-DRL: Standlicht+Abblend" },
+        { "key": "heavenly_angel_eyes_helligkeit", "typ": "Adaption (0-100)", "werte": ["0-100"], "default": "35", "hinweis": "Standlicht-Helligkeit" },
+        { "key": "blinken_comfort", "typ": "Adaption", "werte": ["3x", "5x"], "default": "3x", "hinweis": "Komfortblinker" }
+      ]
+    },
+    {
+      "id": "e9x-comfort", "ecu": "CAS/Karosserie", "hersteller": "BMW E90/E91",
+      "parameter": [
+        { "key": "heimleuchten_dauer", "typ": "Adaption", "werte": ["0s", "30s", "90s"], "default": "0s", "hinweis": "Follow-me-home" },
+        { "key": "spiegel_einklappen_comfort", "typ": "FDL", "werte": ["aktiv", "nicht_aktiv"], "default": "nicht_aktiv" },
+        { "key": "scheibenheber_komfortoeffnung", "typ": "FDL", "werte": ["aktiv", "nicht_aktiv"], "default": "nicht_aktiv" }
+      ]
+    },
+    {
+      "id": "vag-mfd", "ecu": "MFD/KI (Kombiinstrument)", "hersteller": "VAG",
+      "parameter": [
+        { "key": "komfortblinker_4x", "typ": "Adaption", "werte": ["aktiv", "nicht_aktiv"], "default": "nicht_aktiv" },
+        { "key": "gunstiges_lochwinkel_anzeige", "typ": "Adaption", "werte": ["aktiv", "nicht_aktiv"], "default": "nicht_aktiv", "hinweis": "Gangempfehlung" }
+      ]
+    },
+    {
+      "id": "vag-zv", "ecu": "Komfortsteuergerät", "hersteller": "VAG",
+      "parameter": [
+        { "key": "coming_home_dauer", "typ": "Adaption", "werte": ["10", "30", "60"], "default": "30", "hinweis": "Sekunden" },
+        { "key": "sounder_zv", "typ": "Adaption", "werte": ["0-3"], "default": "2", "hinweis": "Quitt h" }
+      ]
+    },
+    {
+      "id": "mb-w204-comfort", "ecu": "SAM/Kombi", "hersteller": "Mercedes W204",
+      "parameter": [
+        { "key": "zusatzheizung", "typ": "Adaption", "werte": ["aktiv", "nicht_aktiv"], "default": "nicht_aktiv" }
+      ]
+    }
+  ]
+}

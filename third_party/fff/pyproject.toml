@@ -1,0 +1,23 @@
+[project]
+name = "openvci"
+version = "0.1.0"
+description = "Universal VCI translator: presents a cheap ELM327 (WiFi/BT/USB) adapter as a J2534 pass-thru device and DoIP gateway for OEM diagnostic software (ODIS PassThru, XENTRY Pass Thru, ...)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "openvci" }]
+keywords = ["obd2", "elm327", "j2534", "doip", "uds", "odis", "xentry", "diagnostics"]
+
+[project.scripts]
+openvci = "openvci.app.cli:main"
+
+[project.optional-dependencies]
+serial = ["pyserial>=3.5"]
+dev = ["pytest>=7"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["openvci*"]

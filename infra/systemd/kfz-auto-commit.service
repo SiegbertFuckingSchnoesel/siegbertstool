@@ -1,0 +1,6 @@
+[Unit]
+Description=KFZ Auto-Commit im NAS-Worktree
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/kfz-auto-commit.sh

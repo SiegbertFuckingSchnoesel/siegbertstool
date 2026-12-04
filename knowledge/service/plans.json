@@ -1,0 +1,78 @@
+{
+  "_meta": {
+    "quelle": "Hersteller-Wartungsplaene (kuratiert) + findservicehistory.de als Worker-Recherchequelle",
+    "hinweis": "Intervalle je nach Fahrzeug/Betrieb variieren — Bedienungsanleitung massgeblich. Kuratiert ohne Gewaehr."
+  },
+  "plans": {
+    "generic": {
+      "motors": [],
+      "regel": "Generischer Plan: Oelservice 15.000 km/12 Monate, Inspektion 30.000 km/24 Monate",
+      "rules": [
+        { "task": "Oelservice (Oel+Filter)", "interval_km": 15000, "interval_months": 12 },
+        { "task": "Inspektion (Oel+Filter+Check)", "interval_km": 30000, "interval_months": 24 },
+        { "task": "Luftfilter", "interval_km": 30000, "interval_months": 24 },
+        { "task": "Innenraumfilter", "interval_km": 20000, "interval_months": 12 },
+        { "task": "Kraftstofffilter (Benziner)", "interval_km": 60000, "interval_months": 48 },
+        { "task": "Zahnriemen pruefen/wechseln", "interval_km": 120000, "interval_months": 72 },
+        { "task": "Zuenkkerzen", "interval_km": 60000, "interval_months": 48 },
+        { "task": "Bremsfluessigkeit", "interval_km": null, "interval_months": 24 },
+        { "task": "Kuehlmittel pruefen", "interval_km": 100000, "interval_months": 60 },
+        { "task": "Getriebeoel pruefen (DSG: wechseln)", "interval_km": 60000, "interval_months": null },
+        { "task": "Klimaanlagen-Service (Desinfektion+Druck)", "interval_km": null, "interval_months": 24 }
+      ]
+    },
+    "bmw-e9x-n52": {
+      "motors": ["N52B30", "N52B25", "M54B30"],
+      "regel": "BMW CBS: flexible Intervalle nach Fahrprofil; konservative Praxisempfehlung fuer Eigenwartung:",
+      "rules": [
+        { "task": "Oelservice (BMW LL-01, 6.5L + HU-Filter)", "interval_km": 15000, "interval_months": 12, "note": "BMW CBS laesst bis 30.000 km zu — Praxis: 15.000" },
+        { "task": "Bremsfluessigkeit DOT4", "interval_km": null, "interval_months": 24, "note": "BMW CBS-Intervall 2 Jahre" },
+        { "task": "Luftfilter", "interval_km": 30000, "interval_months": 36 },
+        { "task": "Mikrofilter (Innenraum)", "interval_km": 20000, "interval_months": 24 },
+        { "task": "Kraftstofffilter (unter Boden, Metall)", "interval_km": 100000, "interval_months": null },
+        { "task": "Zuenkkerzen (NGK/Bosch, 3 Zylinderpaare)", "interval_km": 100000, "interval_months": null },
+        { "task": "Getriebeoel GS6 pruefen", "interval_km": 100000, "interval_months": null, "note": "BMW 'Lifetime' — Praxis: Wechsel 100.000 km empfohlen" },
+        { "task": "Kuehlmittel-Pruefung (Konserveeitting)", "interval_km": 100000, "interval_months": 48 },
+        { "task": "VANOS/Ventilkettenspanner-Hoerprobe", "interval_km": 30000, "interval_months": null, "note": "bei kaltem Motor ratternde Geraeusche -> pruefen" },
+        { "task": "Radlager/Feder Dome Achsvermessung pruefen", "interval_km": 60000, "interval_months": null }
+      ]
+    },
+    "bmw-e9x-diesel-n57": {
+      "motors": ["N57D30"],
+      "regel": "Diesel-Plus: AGR-Kuehler, RUECK, DPF-Asche",
+      "rules": [
+        { "task": "Oelservice LL-04 5W-30", "interval_km": 15000, "interval_months": 12 },
+        { "task": "DPF-Aschewert pruefen (Diagnose)", "interval_km": 30000, "interval_months": null },
+        { "task": "Kraftstofffilter", "interval_km": 60000, "interval_months": 48 },
+        { "task": "Luftfilter", "interval_km": 30000, "interval_months": 36 },
+        { "task": "Bremsfluessigkeit", "interval_km": null, "interval_months": 24 },
+        { "task": "AGR/Kuehler-Reinigung pruefen", "interval_km": 100000, "interval_months": null }
+      ]
+    },
+    "vw-golf-7-ea211": {
+      "motors": ["CZDA", "CHPB"],
+      "regel": "VW Longlife III (flexibel) oder fest 15.000 km",
+      "rules": [
+        { "task": "Oelservice VW 504/507 5W-30", "interval_km": 15000, "interval_months": 12 },
+        { "task": "Zahnriemen pruefen (EA211)", "interval_km": 120000, "interval_months": null, "note": "Hersteller 'Lifetime'; Praxis prueft ab 120k" },
+        { "task": "DSG DQ200 Oel (Mechatronik+Getriebe)", "interval_km": 60000, "interval_months": null, "note": "DQ200: Oelwechsel sehr empfohlen" },
+        { "task": "Bremsfluessigkeit", "interval_km": null, "interval_months": 24 },
+        { "task": "Luftfilter", "interval_km": 60000, "interval_months": 48 },
+        { "task": "Pollenkassette", "interval_km": 30000, "interval_months": 24 },
+        { "task": "Zuenkkerzen", "interval_km": 60000, "interval_months": 48 }
+      ]
+    },
+    "mb-w204-m271": {
+      "motors": ["M271.8"],
+      "regel": "MB Assyst Plus",
+      "rules": [
+        { "task": "Oelservice MB 229.5", "interval_km": 15000, "interval_months": 12 },
+        { "task": "Steuerkette/Kettenspanner pruefen (fruehe MJ!)", "interval_km": 30000, "interval_months": null },
+        { "task": "Luftfilter", "interval_km": 40000, "interval_months": 48 },
+        { "task": "Innenraumfilter Aktivkohle", "interval_km": 20000, "interval_months": 24 },
+        { "task": "Bremsfluessigkeit", "interval_km": null, "interval_months": 24 },
+        { "task": "ATF 722.6 Wechsel (wider 'Lifetime')", "interval_km": 80000, "interval_months": null }
+      ]
+    }
+  }
+}

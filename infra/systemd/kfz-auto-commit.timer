@@ -1,0 +1,9 @@
+[Unit]
+Description=KFZ taeglicher Auto-Commit 22:10
+
+[Timer]
+OnCalendar=*-*-* 22:10:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

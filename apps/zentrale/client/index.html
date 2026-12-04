@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>⚙ S!ΞGßΞЯTST00L 🔧 — Werkstatt-Datenbank</title>
+  <meta name="description" content="⚙ S!ΞGßΞЯTST00L 🔧 — private Werkstatt- und Fahrzeug-Wissensdatenbank: Fahrzeuge, Diagnose, Wartung, Kennfeld">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <meta name="theme-color" content="#11151c">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <header id="topbar">
+    <div class="brand" onclick="nav('#/')">
+      <svg viewBox="0 0 24 24" class="logo" aria-hidden="true"><path d="M3 13h1l2.5-7A2 2 0 0 1 8.4 4.5h7.2a2 2 0 0 1 1.9 1.5L20 13h1v3h-2.1a2.9 2.9 0 0 1-5.8 0h-2.2a2.9 2.9 0 0 1-5.8 0H3v-3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      <span>⚙ S!ΞGßΞЯTST00L 🔧<b>Zentrale</b></span>
+    </div>
+    <nav id="nav"></nav>
+    <div class="top-actions">
+      <span id="obd-dot" class="dot" title="OBD"></span>
+      <span id="live-dot" class="dot live" title="Live"></span>
+      <button id="jarvis-toggle" class="btn ghost" title="Jarvis">💬 Jarvis</button>
+    </div>
+  </header>
+
+  <aside id="jarvis-panel" hidden>
+    <div class="jp-head">J.A.R.V.I.S. <button class="btn ghost sm" onclick="toggleJarvis(false)">×</button></div>
+    <div id="jarvis-log"></div>
+    <form id="jarvis-form"><input id="jarvis-input" placeholder="Frag Jarvis… (Artikelnummer Oelfilter?)" autocomplete="off"><button class="btn">Senden</button></form>
+  </aside>
+
+  <main id="view"></main>
+  <footer id="statusbar"><span id="status-left">bereit</span><span id="status-right"></span></footer>
+
+  <nav id="tabbar" aria-label="Hauptnavigation">
+    <a href="#/" data-tab="home">⌂<span>Start</span></a>
+    <a href="#/fahrzeuge" data-tab="veh">🚗<span>Fahrzeuge</span></a>
+    <a href="#/diagnose" data-tab="diag">🔧<span>Diagnose</span></a>
+    <a href="#/wissen" data-tab="wiss">📚<span>Wissen</span></a>
+    <a href="#/menue" data-tab="more">☰<span>Mehr</span></a>
+  </nav>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

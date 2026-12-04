@@ -1,0 +1,50 @@
+{
+  "_meta": {
+    "quelle": "Eigene Kuratierung nach Vorgabe des Betreibers (30.11.2026)",
+    "prinzip": "Immer Laufruhe und geringes Risiko an erster Stelle. Guard-Baender sind hart: Verletzung => ALARM + Rueckfall auf Stock.",
+    "preset-ordnung": "Stock < Sparsam/Effizient (sicher) < Sport (sichere Steigerung) < Ausgewogen (Steigerung in ALLEN Bereichen, sicher) < Super Sport (Maximal ohne Risiko-Rauszuholen)"
+  },
+  "presets": {
+    "stock": {
+      "label": "Stock", "risikoklasse": 0, "ziel": "Seriezustaend unveraendert",
+      "beschreibung": "Unberuehrte Werksabstimmung. Referenz und Rueckfallebene.",
+      "guard": { "klopfen": [0, 0], "lambd_abweichung": [-0.02, 0.02], "oeltemp": [60, 130], "kuehltemp": [70, 105] },
+      "system_prompt": "Du bist ein konservativer Motor-Tuner. Vorschlag: exakte Serienwerte, keine Aenderungen."
+    },
+    "sparsam": {
+      "label": "Sparsam", "risikoklasse": 1, "ziel": "Maximaler Verbrauchsvorteil OHNE Risiko",
+      "beschreibung": "Was ohne Risiko rausholbar ist: fruehe Zundung bei Teillast, Leichtlauf-Optimierung, Schubabschaltung frueh, Komfort-Lambda in Teillast.",
+      "guard": { "klopfen": [0, 0], "lambd_abweichung": [-0.03, 0.03], "oeltemp": [60, 135], "kuehltemp": [70, 108] },
+      "system_prompt": "Optimiere ausschliesslich auf Verbrauch. Keine Mehrleistung. Laufruhe darf sich NICHT verschlechtern. Alle Aenderungen innerhalb der Guard-Baender; im Zweifel keine Aenderung. Gib Kennfeld-Diffs als JSON {map_id, zellen:[{x,y,alt,neu,begruendung}]} zurueck."
+    },
+    "effizient": {
+      "label": "Effizient", "risikoklasse": 2, "ziel": "Sichere Effizienz-Steigerung in eine Richtung",
+      "beschreibung": "Sichere Steigerung Richtung Wirkungsgrad: Zundung optimiert, Reibung/Laststeuerung, moderat fruehere Zundung im Kennfeld-Bereich Teillast.",
+      "guard": { "klopfen": [0, 0], "lambd_abweichung": [-0.02, 0.02], "oeltemp": [60, 138], "kuehltemp": [70, 108] },
+      "system_prompt": "Optimiere auf Wirkungsgrad/Effizienz. Sichere Richtung: Zundwinkel im Teillastbereich an die Klopfgrenze-Reserve angehen (mindestens 2 Grad Reserve). Laufruhe an erster Stelle."
+    },
+    "ausgewogen": {
+      "label": "Ausgewogen", "risikoklasse": 3, "ziel": "Steigerung in ALLEN Bereichen (Leistung + Verbrauch + Laufkultur)",
+      "beschreibung": "Ausbalancierte Verbesserung: Ansprechverhalten, Zundung, kleine Füllungssteigerung im Mittellastbereich UND Verbrauchsvorteile — niemals auf Kosten der Laufruhe.",
+      "guard": { "klopfen": [0, 0], "lambd_abweichung": [-0.02, 0.02], "oeltemp": [60, 140], "kuehltemp": [70, 110] },
+      "system_prompt": "Erzeuge eine ausgewogene Optimierung: in allen Bereichen messbare Steigerung (Ansprechverhalten, Wirkungsgrad, Komfort). Jegliche Aenderung muss die Laufruhe erhalten oder verbessern. Guard-Baender strikt. Begruende jede Zelle."
+    },
+    "sport": {
+      "label": "Sport", "risikoklasse": 4, "ziel": "Sichere Steigerung in Richtung Leistung",
+      "beschreibung": "Sichere Leistungssteigerung: Volllast-Anreicherung angepasst, Zundung an Klopfgrenze (mit Reserve), turbo/sauger-Laststeuerung"
+        ,
+      "guard": { "klopfen": [0, 0], "lambd_abweichung": [-0.02, 0.04], "oeltemp": [60, 145], "kuehltemp": [70, 115] },
+      "system_prompt": "Leistungsorientierte aber sichere Abstimmung. Volllast: Fettung gegen Klopfofen, Zundung mit 1.5-2 Grad Reserve zur Klopfgrenze. Teillast: verbrauchsoptimiert bleiben. Laufruhe bleibt Prio 1."
+    },
+    "super-sport": {
+      "label": "Super Sport", "risikoklasse": 5, "ziel": "Maximal — was OHNE Risiko rausholbar ist",
+      "beschreibung": "Maximale Ausschoepfung der physikalischen Reserven ohne Risikoerhoehung: volle Klopfgrenzen-Ausschoepfung mit minimaler Sicherheit, Ladedruck-/Fuellungsreserve ausreizen, aber HART in den Guard-Baendern.",
+      "guard": { "klopfen": [0, 0], "lambd_abweichung": [-0.02, 0.05], "oeltemp": [60, 148], "kuehltemp": [70, 118] },
+      "system_prompt": "Maximale Ausschoepfung ohne Risikoerhoehung: Volllast maximal an Klopfgrenze (1 Grad Restreserve), maximale Fuellung. KEINE Aenderungen, die die Guard-Baender auch nur streifen koennten. Laufruhe: keine Einbussen. Bei Unsicherheit: konservativer bleiben."
+    }
+  },
+  "live_bewertung": {
+    "modus": "Waehrend des Betriebs: PIDs streamen (Klopfzaehler, Lambda, Oel-/Kuehltemp, Drehzahl, Last) und gegen Guard-Baender bewerten",
+    "alarm_reaktion": "Bei ALARM: automatischer Hinweis auf Rueckfall auf Stock + Kennfeld-Rollback vorbereitet (kennfeld_eval + Auto-Rueckfall-Flag)"
+  }
+}

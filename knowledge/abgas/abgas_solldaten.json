@@ -1,0 +1,84 @@
+{
+  "_meta": {
+    "quelle": "AU-Richtlinie (Anlage VIIIa StVZO, Nu 6.8.2; Stand 2021/2018-Novellierung) — Grenzwerte als regulatorische Fakten kuratiert",
+    "hinweis": "Ohne Gewaehr; vor Pruefungsanwendung immer gegen die aktuelle AU-Richtlinie + Hersteller-AU-Solldaten pruefen. Herstellerangaben/Plakettenwert haben Vorrang vor den allgemeinen Fallback-Grenzwerten.",
+    "verwendung": "GET /api/abgas?first_reg=YYYY-MM-DD&fuel=benzin|diesel[&euro=4] -> anwendbare Grenzwerte"
+  },
+  "benzin": {
+    "pruefumfang": "CO-Gehalt + Lambda bei erhoehtem Leerlauf (ca. 2,5x Leerlaufdrehzahl); bei EOBD-Fahrzeugen zusaetzlich OBD-Fehlerspeicher-Scan",
+    "regeln": [
+      {
+        "bedingung": "ohne G-Kat (uneregelte Fahrzeuge), Erstzulassung vor 1.10.1986",
+        "co_leerlauf_vol_prozent": 4.5,
+        "hinweis": "Messung im normalen Leerlauf; sehr alte Bestaende"
+      },
+      {
+        "bedingung": "mit G-Kat: keine EG-Typgenehmigung ODER erstmals in Verkehr vor 01.07.2002",
+        "co_erhoehter_leerlauf_vol_prozent": 0.3,
+        "lambda": [0.97, 1.03],
+        "hinweis": "Herstellervorgabe geht vor"
+      },
+      {
+        "bedingung": "mit G-Kat: alle uebrigen (EG-Typgenehmigung ab 01.07.2002)",
+        "co_erhoehter_leerlauf_vol_prozent": 0.2,
+        "lambda": [0.97, 1.03],
+        "hinweis": "Regelfall Euro 3/4/5"
+      },
+      {
+        "bedingung": "Euro 6/VI mit OBD (seit 01.01.2019)",
+        "co_erhoehter_leerlauf_vol_prozent": 0.1,
+        "lambda": [0.97, 1.03],
+        "hinweis": "OBD-Scan ist Bestandteil der Pruefung"
+      }
+    ],
+    "drehzahl": "erhoehter Leerlauf nach Herstellervorgabe; ohne Vorgabe ca. 2500/min"
+  },
+  "diesel": {
+    "pruefumfang": "Truebungsmessung im freien Beschleunigungsvorgang (Messmodus B); ab 01.01.2023 fuer Euro 6 stattdessen Partikelanzahl-Konzentration (PN)",
+    "reihenfolge": "1. AU-Solldaten des Herstellers 2. Plakettenwert am Typenschild 3. Hersteller-Sollwert 4. gesetzlicher Fallback:",
+    "regeln": [
+      {
+        "bedingung": "Erstzulassung vor 01.10.2006",
+        "truebung_max_k_pro_m": 2.5
+      },
+      {
+        "bedingung": "Erstzulassung ab 01.10.2006 (bis Euro 5)",
+        "truebung_max_k_pro_m": 1.5
+      },
+      {
+        "bedingung": "Euro 6/VI, Pruefungen 01.01.2019 bis 31.12.2022",
+        "truebung_max_k_pro_m": 0.25
+      },
+      {
+        "bedingung": "Euro 6/VI, ab 01.01.2023",
+        "pn_max_pro_cm3": 250000,
+        "hinweis": "2,5 x 10^5 PN/cm^3 statt Truebungsmessung"
+      }
+    ]
+  },
+  "euro_stufen_ez": {
+    "euro1": "01.01.1993 (Typgenehmigung)",
+    "euro2": "01.01.1997",
+    "euro3": "01.01.2000",
+    "euro4": "01.01.2005",
+    "euro5": "01.09.2009",
+    "euro6": "01.09.2014",
+    "hinweis": "Erstzulassung eines Typs kann spaeter liegen als Typgenehmigungsdatum"
+  },
+  "beispiele_gekuratet": {
+    "BMW E91 325i N52 (EZ 2006, Euro 4, Benzin)": {
+      "co_erhoehter_leerlauf_vol_prozent": 0.2,
+      "lambda": [0.97, 1.03],
+      "obd_scan": true
+    },
+    "BMW E91 325d (EZ 2010, Euro 5, Diesel)": {
+      "truebung_max_k_pro_m": "Hersteller-AU-Solldaten, Fallback 1.5 (EZ ab 10/2006)",
+      "obd_scan": true
+    },
+    "VW Golf VII 1.4 TSI (EZ 2015, Euro 6, Benzin)": {
+      "co_erhoehter_leerlauf_vol_prozent": 0.1,
+      "lambda": [0.97, 1.03],
+      "obd_scan": true
+    }
+  }
+}

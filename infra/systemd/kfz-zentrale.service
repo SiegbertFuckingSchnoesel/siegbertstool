@@ -1,0 +1,15 @@
+[Unit]
+Description=KFZ-Zentrale (Werkstatt-Datenbank, :5100)
+After=network-online.target kfz-db-tunnel.service
+Wants=kfz-db-tunnel.service
+
+[Service]
+Type=simple
+WorkingDirectory=%h/.local/share/pi-coder-nas/kfz/worktree
+ExecStart=/usr/bin/node apps/zentrale/server/index.js
+Restart=always
+RestartSec=5
+Environment=NODE_OPTIONS=--max-old-space-size=512
+
+[Install]
+WantedBy=default.target

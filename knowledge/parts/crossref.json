@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "quelle": "OE-/Handelsnummern gängiger Hersteller (Mann, Mahle, Bosch, NGK, Sachs...), kuratiert fuer E91-Familie + Beispiele",
+    "hinweis": "Artikelnummern VOR Bestellung gegen Katalog pruefen; Worker (part-research/price-check) ergaenzt Preise via eBay/Autodoc.",
+    "verwendung": "Service-Paket (Teile-Suche), Artikelnummer-Abfrage (Jarvis), Preisvergleich"
+  },
+  "parts": [
+    { "name": "Oelfilter BMW N52/N54/N55", "oe": "BMW 11 42 7 513 249", "oem_nr": "11427513249", "motors": ["N52B30", "N53B30", "N52B25"], "aftermarket": [ { "marke": "Mann", "nr": "HU 816/4 z" }, { "marke": "Mahle", "nr": "OC 980" }, { "marke": "Bosch", "nr": "0 451 103 049" } ], "note": "Patronenfilter oben, O-Ringe beilegen" },
+    { "name": "Oelfilter BMW M54B30", "oe": "BMW 11 42 7 513 093", "oem_nr": "11427513093", "motors": ["M54B30"], "aftermarket": [ { "marke": "Mann", "nr": "HU 816/2" }, { "marke": "Mahle", "nr": "OC 959" } ] },
+    { "name": "Luftfilter BMW E90 325i N52", "oe": "BMW 13 72 7 527 586", "oem_nr": "13727527586", "motors": ["N52B30"], "aftermarket": [ { "marke": "Mann", "nr": "C 30 130" }, { "marke": "Mahle", "nr": "LX 1557" } ] },
+    { "name": "Mikrofilter (Innenraum) BMW E90/E91", "oe": "BMW 64 31 9 127 545", "oem_nr": "64319127545", "motors": ["N52B30", "M54B30"], "aftermarket": [ { "marke": "Mann", "nr": "CU 2412" }, { "marke": "Mahle", "nr": "LA 827" } ] },
+    { "name": "Kraftstofffilter BMW E90 N52", "oe": "BMW 13 32 7 628 468", "oem_nr": "13327628468", "motors": ["N52B30"], "aftermarket": [ { "marke": "Mann", "nr": "WK 970/3" }, { "marke": "Mahle", "nr": "KL 335" } ] },
+    { "name": "Zuenkkerzen BMW N52 (6 Zyl.)", "oe": "BMW 12 12 9 235 815", "oem_nr": "12129235815", "motors": ["N52B30", "N52B25"], "aftermarket": [ { "marke": "NGK", "nr": "ILZKAR7D11" }, { "marke": "Bosch", "nr": "0 242 236 692" } ] },
+    { "name": "Bremsbelag Vorne BMW E91 325i", "oe": "BMW 34 11 6 862 106", "oem_nr": "34116862106", "motors": ["N52B30"], "aftermarket": [ { "marke": "TRW", "nr": "GDB3392" }, { "marke": "ATE", "nr": "13.0460-2820.2" } ], "note": "Bremssattel-Vorderachse 300mm Brembo" },
+    { "name": "Bremsbelag Hinten BMW E91 325i", "oe": "BMW 34 21 6 862 108", "oem_nr": "34216862108", "motors": ["N52B30"], "aftermarket": [ { "marke": "TRW", "nr": "GDB1330" }, { "marke": "ATE", "nr": "13.0460-7176.2" } ] },
+    { "name": "Oelfilter VW EA211 1.4 TSI", "oe": "VW 04E 115 561 H", "oem_nr": "04E115561H", "motors": ["CZDA", "CHPB"], "aftermarket": [ { "marke": "Mann", "nr": "HU 719/7" }, { "marke": "Mahle", "nr": "OC 1019" } ] },
+    { "name": "Luftfilter VW Golf VII 1.4 TSI", "oe": "VW 5Q0 129 620 C", "oem_nr": "5Q0129620C", "motors": ["CZDA"], "aftermarket": [ { "marke": "Mann", "nr": "C 38 114" }, { "marke": "Mahle", "nr": "LX 2801" } ] },
+    { "name": "Oelfilter Opel A14NET", "oe": "Opel 56 50 098", "oem_nr": "5650098", "motors": ["A14NET"], "aftermarket": [ { "marke": "Mann", "nr": "HU 712/8 x" }, { "marke": "Mahle", "nr": "OC 2179" } ] },
+    { "name": "Oelfilter MB M271.8", "oe": "MB A 006 180 26 09", "oem_nr": "A0061802609", "motors": ["M271.8"], "aftermarket": [ { "marke": "Mann", "nr": "HU 726/4" }, { "marke": "Mahle", "nr": "OC 986" } ] },
+    { "name": "Kaeltemittel R134a 1 kg", "oe": "div.", "oem_nr": "R134a", "motors": [], "aftermarket": [ { "marke": "div.", "nr": "R134a 1000g" } ], "note": "E91: 590 g Fuellmenge" },
+    { "name": "Kaeltemittel R1234yf 500g", "oe": "div.", "oem_nr": "R1234yf", "motors": [], "aftermarket": [ { "marke": "div.", "nr": "R1234yf 500g" } ], "note": "Golf VII: 490 g" }
+  ]
+}

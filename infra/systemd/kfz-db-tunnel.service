@@ -1,0 +1,12 @@
+[Unit]
+Description=KFZ DB-Tunnel (MariaDB nas0:3307 -> lokal 33007)
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/ssh -N -L 33007:127.0.0.1:3307 -o ServerAliveInterval=20 -o ServerAliveCountMax=3 -o ExitOnForwardFailure=yes -o BatchMode=yes user@nas.local
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

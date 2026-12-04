@@ -1,0 +1,131 @@
+{
+  "_meta": {
+    "quelle": "KBA-Schluesselverzeichnis (kuratierte Basis, Stand 30.11.2026) + Herstellerangaben",
+    "hinweis": "Kuratierte Seed-Daten ohne Gewaehr — vor Verwendung am Fahrzeug pruefen. Vollimport: scripts/fetch-data.sh (KBA fz6 XLSX).",
+    "schema": {
+      "hsn": "Herstellerschluesselnummer (4-stellig, ohne fuehrende Nullen vergleichbar)",
+      "tsn": "Typschluesselnummer (2-3 Zeichen + evtl. 3-stellige Variante)",
+      "fuellmengen": "motoroel {gesamt, mit_filter, viskositaet, drehmomente}, getriebe {art, menge, note}, kuehlmittel_l, kaeltemittel {typ, gramm, kompressoroel_ml, pag}, bremsfluessigkeit, adblue_l",
+      "oel_freigaben": "OEM-Freigaben (z. B. BMW LL-01, MB 229.5, VW 504 00, dexos2)",
+      "viskositaeten": "typische SAE-Klassen"
+    }
+  },
+  "entries": [
+    {
+      "hsn": "0001", "tsn": "ALL", "brand": "BMW", "model": "325i", "variant": "E90 Limousine N52", "engine_code": "N52B30",
+      "fuel": "Benzin", "power_kw": 160, "displacement_cm3": 2996, "gearbox": "6-Gang schalt/AT", "body": "Limousine", "years": "2005-2007",
+      "fuellmengen": {
+        "motoroel": { "gesamt": 6.5, "mit_filter": 6.5, "viskositaet": "0W-30 / 5W-30", "drehmomente": { "oelablassschraube": "25 Nm", "oelfilterdeckel": "25 Nm (10 Nm Anzug + 90°)" } },
+        "getriebe": { "art": "Getrag GS6S45BZ (RHD/E90 325i: GS6-17BG?)", "menge": "ca. 1.2 L (Lifetime, Pruefung)", "note": "BMW GS6: 'Lifetime' — Werkstattpraxis prueft alle 100.000 km" },
+        "kuehlmittel_l": 11.0, "bremse": "DOT 4, alle 2 Jahre",
+        "kaeltemittel": { "typ": "R134a", "gramm": 590, "kompressoroel_ml": 180, "pag": "PAG 46" },
+        "kraftstofftank_l": 60
+      },
+      "oel_freigaben": ["BMW Longlife-01", "BMW Longlife-01 FE", "ACEA A3/B4"],
+      "viskositaeten": ["0W-30", "5W-30", "5W-40"],
+      "note": "E90 325i N52B30 160 kW — Seed-Eintrag des Betreibers (E91-Familie)"
+    },
+    {
+      "hsn": "0001", "tsn": "ALM", "brand": "BMW", "model": "325i touring", "variant": "E91 N52", "engine_code": "N52B30",
+      "fuel": "Benzin", "power_kw": 160, "displacement_cm3": 2996, "gearbox": "6-Gang", "body": "Kombi", "years": "2005-2007",
+      "fuellmengen": {
+        "motoroel": { "gesamt": 6.5, "mit_filter": 6.5, "viskositaet": "0W-30 / 5W-30", "drehmomente": { "oelablassschraube": "25 Nm", "oelfilterdeckel": "25 Nm" } },
+        "getriebe": { "art": "6-Gang", "menge": "Lifetime, pruefen" },
+        "kuehlmittel_l": 11.0, "bremse": "DOT 4 alle 2 Jahre",
+        "kaeltemittel": { "typ": "R134a", "gramm": 590, "kompressoroel_ml": 180, "pag": "PAG 46" },
+        "kraftstofftank_l": 60
+      },
+      "oel_freigaben": ["BMW Longlife-01", "ACEA A3/B4"],
+      "viskositaeten": ["0W-30", "5W-30"],
+      "abgas_soll": { "klasse": "Euro 4 (EZ 2006, Benzin)", "co_erhoehter_leerlauf_vol_prozent": 0.2, "lambda": [0.97, 1.03], "obd_scan": true },
+      "note": "E91 325i touring (Fahrzeug des Betreibers) — TSN-Belegung bitte im Fahrzeugschein pruefen (2.2/2.3)"
+    },
+    {
+      "hsn": "0001", "tsn": "ALZ", "brand": "BMW", "model": "330i", "variant": "E90/E91 N52B30 190kW", "engine_code": "N52B30B",
+      "fuel": "Benzin", "power_kw": 190, "displacement_cm3": 2996, "gearbox": "6-Gang/AT", "body": "Lim/Kombi", "years": "2005-2007",
+      "fuellmengen": {
+        "motoroel": { "gesamt": 6.5, "mit_filter": 6.5, "viskositaet": "0W-30 / 5W-30" },
+        "kuehlmittel_l": 11.0, "bremse": "DOT 4", "kaeltemittel": { "typ": "R134a", "gramm": 590, "kompressoroel_ml": 180, "pag": "PAG 46" }
+      },
+      "oel_freigaben": ["BMW Longlife-01", "ACEA A3/B4"],
+      "viskositaeten": ["0W-30", "5W-30"],
+      "note": "Seed — TSN pruefen"
+    },
+    {
+      "hsn": "0001", "tsn": "MJ", "brand": "BMW", "model": "330d", "variant": "E91 N57 M57?", "engine_code": "N57D30",
+      "fuel": "Diesel", "power_kw": 180, "displacement_cm3": 2993, "gearbox": "6-Gang/AT", "body": "Kombi", "years": "2009-2011",
+      "fuellmengen": {
+        "motoroel": { "gesamt": 6.5, "mit_filter": 6.5, "viskositaet": "5W-30 (C3)" },
+        "kuehlmittel_l": 12.0, "bremse": "DOT 4", "adblue_l": "ca. 20 (Nachfuellbeh.)"
+      },
+      "oel_freigaben": ["BMW Longlife-04", "ACEA C3"],
+      "viskositaeten": ["5W-30"],
+      "note": "Seed — pruefen"
+    },
+    {
+      "hsn": "0603", "tsn": "ABC", "brand": "Volkswagen", "model": "Golf", "variant": "VII 1.4 TSI", "engine_code": "EA211 CZDA",
+      "fuel": "Benzin", "power_kw": 92, "displacement_cm3": 1395, "gearbox": "6-Gang/DSG", "body": "Kompakt", "years": "2012-2020",
+      "fuellmengen": {
+        "motoroel": { "gesamt": 4.0, "mit_filter": 4.0, "viskositaet": "5W-30/5W-40", "drehmomente": { "oelablassschraube": "30 Nm" } },
+        "getriebe": { "art": "DSG DQ200", "menge": "ca. 1.7 L DSG-Getriebeoel (G 052 512 A2) — Wechsel empfohlen alle 60.000 km", "note": "Trockenen DSG (DQ200) oefter wechseln als 'Lifetime'" },
+        "kuehlmittel_l": 6.5, "bremse": "DOT 4",
+        "kaeltemittel": { "typ": "R1234yf", "gramm": 490, "kompressoroel_ml": 110, "pag": "PAG 46 (ND-11 kompatibel pruefen)" }
+      },
+      "oel_freigaben": ["VW 504 00 / 507 00", "ACEA C3"],
+      "viskositaeten": ["5W-30", "5W-40"],
+      "note": "Beispiel-Eintrag (fabucar.ai-Demo-HSN 0603 ist Seat; hier als VW-Golf-Seed — TSN pruefen)"
+    },
+    {
+      "hsn": "0603", "tsn": "PL", "brand": "SEAT", "model": "Leon", "variant": "5F 1.4 TSI", "engine_code": "EA211",
+      "fuel": "Benzin", "power_kw": 92, "displacement_cm3": 1395, "gearbox": "6-Gang", "body": "Kompakt", "years": "2013-2020",
+      "fuellmengen": { "motoroel": { "gesamt": 4.0, "mit_filter": 4.0, "viskositaet": "5W-30" }, "kuehlmittel_l": 6.5, "bremse": "DOT 4" },
+      "oel_freigaben": ["VW 504 00 / 507 00"],
+      "viskositaeten": ["5W-30"],
+      "note": "Seed — pruefen"
+    },
+    {
+      "hsn": "0587", "tsn": "ACF", "brand": "Mercedes-Benz", "model": "C 200", "variant": "W204 M271", "engine_code": "M271.8",
+      "fuel": "Benzin", "power_kw": 135, "displacement_cm3": 1796, "gearbox": "5-Gang AT", "body": "Limousine", "years": "2007-2014",
+      "fuellmengen": {
+        "motoroel": { "gesamt": 5.5, "mit_filter": 5.8, "viskositaet": "5W-30/0W-30" },
+        "getriebe": { "art": "722.6 AT", "menge": "ca. 7.0 L (Wechsel sehr empfohlen, MB 'Lifetime'-Nominal)", "note": "722.6: 236.10/236.15 ATF" },
+        "kuehlmittel_l": 8.5, "bremse": "DOT 4 plus", "kaeltemittel": { "typ": "R134a", "gramm": 590, "kompressoroel_ml": 100, "pag": "PAG 46" }
+      },
+      "oel_freigaben": ["MB 229.5", "MB 229.51 (Low SAPS)"],
+      "viskositaeten": ["0W-30", "5W-30", "5W-40"],
+      "note": "Seed — pruefen"
+    },
+    {
+      "hsn": "0407", "tsn": "AAL", "brand": "Audi", "model": "A4", "variant": "B8 2.0 TDI", "engine_code": "EA888?/CAEB? (TDI: CAGA/CGL)",
+      "fuel": "Diesel", "power_kw": 105, "displacement_cm3": 1968, "gearbox": "6-Gang/DSG", "body": "Avant/Lim", "years": "2008-2015",
+      "fuellmengen": { "motoroel": { "gesamt": 4.6, "mit_filter": 4.6, "viskositaet": "5W-30 C3" }, "kuehlmittel_l": 7.0, "bremse": "DOT 4", "adblue_l": "ca. 17" },
+      "oel_freigaben": ["VW 507 00", "ACEA C3"],
+      "viskositaeten": ["5W-30"],
+      "note": "Seed (EA288/EA189 je MJ pruefen)"
+    },
+    {
+      "hsn": "0039", "tsn": "A", "brand": "Opel", "model": "Astra", "variant": "J 1.4 Turbo", "engine_code": "A14NET",
+      "fuel": "Benzin", "power_kw": 88, "displacement_cm3": 1364, "gearbox": "5/6-Gang", "body": "Kompakt", "years": "2009-2015",
+      "fuellmengen": { "motoroel": { "gesamt": 3.5, "mit_filter": 3.5, "viskositaet": "5W-30 dexos2" }, "kuehlmittel_l": 6.2, "bremse": "DOT 4" },
+      "oel_freigaben": ["GM dexos2 (GB2D02280A2)", "ACEA C3"],
+      "viskositaeten": ["5W-30"],
+      "note": "Seed — pruefen"
+    },
+    {
+      "hsn": "8283", "tsn": "AAA", "brand": "Ford", "model": "Focus", "variant": "Mk3 1.0 EcoBoost", "engine_code": "1.0 EcoBoost",
+      "fuel": "Benzin", "power_kw": 74, "displacement_cm3": 999, "gearbox": "5/6-Gang", "body": "Kompakt", "years": "2011-2018",
+      "fuellmengen": { "motoroel": { "gesamt": 4.1, "mit_filter": 4.1, "viskositaet": "5W-30 (WSS-M2C913-C/D)" }, "kuehlmittel_l": 5.9, "bremse": "DOT 4" },
+      "oel_freigaben": ["Ford WSS-M2C913-D", "ACEA A5/B5"],
+      "viskositaeten": ["5W-30"],
+      "note": "Seed — pruefen"
+    },
+    {
+      "hsn": "0998", "tsn": "BAA", "brand": "SKODA", "model": "Octavia", "variant": "III 1.6 TDI", "engine_code": "EA288 CRKB",
+      "fuel": "Diesel", "power_kw": 85, "displacement_cm3": 1598, "gearbox": "6-Gang/DSG", "body": "Combi", "years": "2013-2020",
+      "fuellmengen": { "motoroel": { "gesamt": 4.3, "mit_filter": 4.3, "viskositaet": "5W-30 C3" }, "kuehlmittel_l": 7.0, "bremse": "DOT 4", "adblue_l": "ca. 13" },
+      "oel_freigaben": ["VW 507 00", "ACEA C3"],
+      "viskositaeten": ["5W-30"],
+      "note": "Seed — pruefen"
+    }
+  ]
+}

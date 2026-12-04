@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "quelle": "Kuratiert: typische Stellglied-Tests (UDS 2F IO-Control / herstellerspezifische Tests)",
+    "prinzip": "Jede Ansteuerung nur mit aktiver OBD-Verbindung, Fahrzeug still, Bestaetigungs-Pflicht (Zwei-Stufen-Flow der API).",
+    "erweiterung": "openvci (third_party/fff) erlaubt herstellerspezifische Vertiefung (BMW-E-Serie: INPA-Schema)."
+  },
+  "profiles": [
+    { "id": "relais-klima", "ecu": "IHKA/Klima", "name": "Klimakompressor-Relais", "beschreibung": "Schaltet Kompressorkupplung haendisch (Diagnose: Kupplung/Kondensator-Luefter)", "befehle": ["an", "aus", "puls"], "risiko": "niedrig", "voraussetzung": "Motor aus, Zundung an" },
+    { "id": "luefter-kuehl", "ecu": "DME", "name": "Kuehlerluefter Stufe 1/2", "beschreibung": "Luefterstufen durchschalten (Temperaturdiagnose/Luefterrelais)", "befehle": ["an", "aus", "test"], "risiko": "niedrig", "voraussetzung": "Zundung an" },
+    { "id": "pumpe-kraftstoff", "ecu": "DME", "name": "Kraftstoffpumpe Vorfoerderpumpe", "beschreibung": "Pumpe direkt ansteuern (Druckmessung am Rail)", "befehle": ["an", "aus", "puls"], "risiko": "mittel", "voraussetzung": "Motor AUS; Druckmessgert angeschlossen" },
+    { "id": "injektor-pruef", "ecu": "DME", "name": "Injektor-Einzelansteuerung (Lecktest)", "beschreibung": "Injektor einzeln oeffnen (Leckage-Pruefung Kaltstart)", "befehle": ["puls"], "risiko": "mittel", "voraussetzung": "Motor aus, Rail entlastet" },
+    { "id": "vanos-stell", "ecu": "DME", "name": "VANOS-Stellmotoren Einlass/Auslass (BMW)", "beschreibung": "VANOS-Ventile ansteuern (Positionstest)", "befehle": ["test"], "risiko": "mittel", "voraussetzung": "Motor leerlaufend, Oeltemperatur 60+" },
+    { "id": "egr-test", "ecu": "DDE/DME", "name": "AGR-Ventil Testfahrt/Stellweg", "beschreibung": "AGR voll oeffnen/schliessen (Stellweg-Pruefung)", "befehle": ["an", "aus", "test"], "risiko": "niedrig", "voraussetzung": "Motor leerlaufend" },
+    { "id": "drossel-ler", "ecu": "DME", "name": "Drosselklappe Stellweg-Anlernen", "beschreibung": "DK-Anlernen (nach Reinigung/Tausch)", "befehle": ["test"], "risiko": "niedrig", "voraussetzung": "Zundung an, Motor aus" },
+    { "id": "tuergurt-ton", "ecu": "Karosserie", "name": "Gurtwarner/Akustiktest (Deklarations-Check)", "beschreibung": "Warner akustisch pruefen (bei Coding-Aenderungen)", "befehle": ["puls"], "risiko": "niedrig", "voraussetzung": "Fahrzeug still" },
+    { "id": "scheiben-wischer", "ecu": "Karosserie", "name": "Wischerheizung/Wischertest", "beschreibung": "Wischerbewegung direkt (Anlern-/Endlagenposition)", "befehle": ["puls", "an", "aus"], "risiko": "niedrig", "voraussetzung": "Sichtkontakt" },
+    { "id": "lampe-niveau", "ecu": "LSV/Leuchten", "name": "Leuchtweitenregulierung Test", "beschreibung": "LWR durchfahren (Zielwerte nach Beladung)", "befehle": ["test"], "risiko": "niedrig", "voraussetzung": "Zundung an" }
+  ]
+}

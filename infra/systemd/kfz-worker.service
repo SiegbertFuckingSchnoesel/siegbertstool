@@ -1,0 +1,14 @@
+[Unit]
+Description=KFZ-Worker (Jobs: Teile, Preise, Recherche, KI-Diagnose)
+After=kfz-zentrale.service
+BindsTo=kfz-zentrale.service
+
+[Service]
+Type=simple
+WorkingDirectory=%h/.local/share/pi-coder-nas/kfz/worktree
+ExecStart=/usr/bin/python3 -u worker/kfz_worker.py
+Restart=always
+RestartSec=8
+
+[Install]
+WantedBy=default.target

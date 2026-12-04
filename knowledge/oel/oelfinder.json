@@ -1,0 +1,43 @@
+{
+  "_meta": {
+    "quelle": "Kuratiert nach Hersteller-Freigaben (Liqui-Moly-Oelfinder-Prinzip nachgebaut, private Nutzung)",
+    "hinweis": "Produkt-/Artikelnummern als Beispiele gängiger Handelsware — vor Bestellung gegen aktuellen Katalog des Herstellers pruefen. Der Worker (Workflow part-research) ergänzt aktuelle Preise.",
+    "verwendung": "OelFinder: Fahrzeug/Motor -> Freigaben (kba/engines) -> passende Produkte (hier) + Fuellmengen"
+  },
+  "freigaben": {
+    "BMW Longlife-01": { "viskositaeten": ["0W-30", "5W-30", "5W-40"], "acea": "A3/B4", "typ": "HC-Synthese/Vollsynthese, Normal-Service" },
+    "BMW Longlife-01 FE": { "viskositaeten": ["0W-30"], "acea": "A3/B4", "typ": "Fuel-Economy-Variante" },
+    "BMW Longlife-04": { "viskositaeten": ["5W-30"], "acea": "C3", "typ": "Low-SAPS Diesel/PARTIKELFILTER" },
+    "MB 229.5": { "viskositaeten": ["0W-30", "5W-30", "5W-40"], "acea": "A3/B4", "typ": "Normal-Service" },
+    "MB 229.51": { "viskositaeten": ["5W-30"], "acea": "C3", "typ": "Low SAPS" },
+    "MB 229.52": { "viskositaeten": ["5W-30"], "acea": "C3", "typ": "Low SAPS (Euro 5/6 Diesel)" },
+    "VW 504 00 / 507 00": { "viskositaeten": ["5W-30", "5W-40"], "acea": "C3", "typ": "Longlife Flexible (LLIII)" },
+    "VW 502 00": { "viskositaeten": ["5W-30", "5W-40"], "acea": "A3/B4", "typ": "Normal-Service Benziner" },
+    "VW 505 01": { "viskositaeten": ["5W-40"], "acea": "C3", "typ": "PD-Diesel (Pumpe-Duese)" },
+    "GM dexos2": { "viskositaeten": ["5W-30"], "acea": "C3", "typ": "EU-Allzweck Benziner+Diesel" },
+    "Ford WSS-M2C913-D": { "viskositaeten": ["5W-30"], "acea": "A5/B5", "typ": "Benziner Normal, teilsynthese moeglich" },
+    "Ford WSS-M2C950-A": { "viskositaeten": ["0W-30"], "acea": "C2", "typ": "Diesel mit DPF (1.5/2.0 TDCi)" },
+    "Volvo VBS 4-2": { "viskositaeten": ["0W-20"], "acea": "A5/B5/C5", "typ": "Drive-E Motoren (neuere MJ 0W-20 Pflicht!)" },
+    "Renault RN0700/RN0710": { "viskositaeten": ["5W-30", "5W-40"], "acea": "C3/A3B4", "typ": "RN0710: Turbo-Diesel" },
+    "Fiat 9.55535-N2/H2": { "viskositaeten": ["5W-40"], "acea": "A3/B4/C3", "typ": "N2 Benziner, H2 Diesel" }
+  },
+  "produkte": [
+    { "marke": "Liqui Moly", "name": "Top Tec 4200 5W-30", "artikelnummer": "2318", "viskositaet": "5W-30", "freigaben": ["BMW Longlife-01", "MB 229.5", "VW 502 00", "VW 505 01", "dexos2"], "acea": "C3", "inhalt_l": 5 },
+    { "marke": "Liqui Moly", "name": "Top Tec 4600 5W-30", "artikelnummer": "2171", "viskositaet": "5W-30", "freigaben": ["BMW Longlife-04", "MB 229.51", "MB 229.52", "VW 504 00 / 507 00"], "acea": "C3", "inhalt_l": 5 },
+    { "marke": "Liqui Moly", "name": "Leichtlauf High Tech 5W-40", "artikelnummer": "2582", "viskositaet": "5W-40", "freigaben": ["BMW Longlife-01", "MB 229.5", "VW 502 00"], "acea": "A3/B4", "inhalt_l": 5 },
+    { "marke": "Liqui Moly", "name": "Special Tec AA 0W-30", "artikelnummer": "2188", "viskositaet": "0W-30", "freigaben": ["BMW Longlife-01 FE"], "acea": "A3/B4", "inhalt_l": 5 },
+    { "marke": "Liqui Moly", "name": "Synthoil Energy 0W-30", "artikelnummer": "1947", "viskositaet": "0W-30", "freigaben": ["BMW Longlife-01"], "acea": "A3/B4", "inhalt_l": 5 },
+    { "marke": "Liqui Moly", "name": "Top Tec 4600 5W-30 (1L)", "artikelnummer": "2170", "viskositaet": "5W-30", "freigaben": ["VW 504 00 / 507 00", "MB 229.52", "BMW Longlife-04"], "acea": "C3", "inhalt_l": 1 },
+    { "marke": "Motul", "name": "Specific 504.00/507.00 5W-30", "artikelnummer": "109376", "viskositaet": "5W-30", "freigaben": ["VW 504 00 / 507 00"], "acea": "C3", "inhalt_l": 5 },
+    { "marke": "Motul", "name": "Specific LL-01 5W-30", "artikelnummer": "109478", "viskositaet": "5W-30", "freigaben": ["BMW Longlife-01"], "acea": "A3/B4", "inhalt_l": 5 },
+    { "marke": "Castrol", "name": "EDGE 5W-30 LL", "artikelnummer": "157BD", "viskositaet": "5W-30", "freigaben": ["BMW Longlife-01", "MB 229.5", "VW 502 00"], "acea": "C3", "inhalt_l": 5 },
+    { "marke": "Castrol", "name": "EDGE Titanium FST 5W-30 C3", "artikelnummer": "15D82", "viskositaet": "5W-30", "freigaben": ["BMW Longlife-04", "MB 229.51", "VW 504 00 / 507 00", "dexos2"], "acea": "C3", "inhalt_l": 5 },
+    { "marke": "Mobil", "name": "Mobil 1 ESP 5W-30", "artikelnummer": "153548", "viskositaet": "5W-30", "freigaben": ["BMW Longlife-04", "MB 229.51", "MB 229.52", "VW 504 00 / 507 00"], "acea": "C3", "inhalt_l": 4 },
+    { "marke": "Mobil", "name": "Mobil 1 FS 0W-40", "artikelnummer": "152060", "viskositaet": "0W-40", "freigaben": ["MB 229.5", "BMW Longlife-01"], "acea": "A3/B4", "inhalt_l": 4 },
+    { "marke": "Shell", "name": "Helix Ultra ECT C3 5W-30", "artikelnummer": "550040940", "viskositaet": "5W-30", "freigaben": ["BMW Longlife-04", "MB 229.51", "VW 504 00 / 507 00"], "acea": "C3", "inhalt_l": 5 },
+    { "marke": "Valvoline", "name": "SynPower XL-III 5W-30", "artikelnummer": "872566", "viskositaet": "5W-30", "freigaben": ["VW 504 00 / 507 00", "MB 229.51"], "acea": "C3", "inhalt_l": 5 },
+    { "marke": "Total", "name": "Quartz INEO Long Life 5W-30", "artikelnummer": "213252", "viskositaet": "5W-30", "freigaben": ["VW 504 00 / 507 00", "MB 229.51"], "acea": "C3", "inhalt_l": 5 },
+    { "marke": "Ravenol", "name": "VMP 5W-30", "artikelnummer": "1111136-004-01-999", "viskositaet": "5W-30", "freigaben": ["VW 504 00 / 507 00", "BMW Longlife-04", "MB 229.51"], "acea": "C3", "inhalt_l": 5 },
+    { "marke": "Meyle", "name": "Longlife 5W-30", "artikelnummer": "MYL0015", "viskositaet": "5W-30", "freigaben": ["VW 504 00 / 507 00"], "acea": "C3", "inhalt_l": 5 }
+  ]
+}

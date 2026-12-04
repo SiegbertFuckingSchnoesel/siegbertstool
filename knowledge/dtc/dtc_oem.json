@@ -1,0 +1,64 @@
+{
+  "_meta": {
+    "quelle": "Herstellerspezifische Codes (kuratierte Kernmenge: BMW Hex/P1xxx, VAG, MB); Vollimport via scripts/fetch-data.sh (Wal33D: 18.805 OEM-Codes, 33 Marken)",
+    "hinweis": "Kuratiert ohne Gewaehr. Demo-Simulator des KFZ-Projekts meldet 2A82 als Beispiel."
+  },
+  "brands": {
+    "bmw": {
+      "brand": "BMW",
+      "codes": {
+        "2A82": { "text": "VANOS Einlass: Position nicht erreichbar / Stellverfahren", "typ": "VANOS", "typisch": "Oelversorgung VANOS-Stellmotoren (VanoCheck), Stellmuttern-Repair-Kit" },
+        "2A87": { "text": "VANOS Auslass: Position", "typ": "VANOS" },
+        "2A94": { "text": "Nockenwellen-Sensor Einlass plausibel", "typ": "Ventiltrieb" },
+        "2A98": { "text": "Kurbelwelle/Nockenwelle Korrelation (Einlass)", "typ": "Steuertrieb", "typisch": "Steuerkette/Spanner pruefen" },
+        "2D37": { "text": "EGR-Stellweg zu klein", "typ": "Diesel/EGR" },
+        "30BA": { "text": "DME: Anhaengemodul Klopfsensor-Signal", "typ": "Klopfregelung" },
+        "30E9": { "text": "Klopfsensor 1: Signal", "typ": "Klopfregelung" },
+        "30F3": { "text": "Kraftstoffdruck-Nachforderung", "typ": "Kraftstoff" },
+        "4EC9": { "text": "Lambdasonde nach Kat B1: Heizung", "typ": "Abgas" },
+        "1B58": { "text": "Elektrische Kuehlmittelpumpe: Ansteuerung", "typ": "Kuehlung", "typisch": "N52: EWP/Wasserpumpe + Relais" },
+        "1C20": { "text": "DME: Bordnetz-Steuergert unbekannt", "typ": "Elektrik" },
+        "2781": { "text": "Gemischadaption Systemfehler", "typ": "Gemisch" },
+        "2789": { "text": "Gemisch zu mager Bank 1", "typ": "Gemisch" },
+        "278A": { "text": "Gemisch zu mager Bank 2", "typ": "Gemisch" },
+        "12A101": { "text": "Oelstandssensor plausibel", "typ": "Oelkreislauf" },
+        "1C3101": { "text": "DME: Zuendungsschloss-Signal", "typ": "Elektrik" },
+        "P1083": { "text": "BMW: Gemischregelung zu mager", "typ": "Gemisch" },
+        "P10BE": { "text": "BMW: Kuehlmittelpumpensteuerung", "typ": "Kuehlung" },
+        "P16F0": { "text": "BMW: VANOS Einlass, Stellfehler", "typ": "VANOS" }
+      }
+    },
+    "vw": {
+      "brand": "VW/Audi/Skoda/Seat (VAG)",
+      "codes": {
+        "P1093": { "text": "VAG: Gemisch zu mager (Teillast Bank1)", "typ": "Gemisch" },
+        "P2015": { "text": "VAG: Saugrohrklappensteller Position", "typ": "Ansaugung", "typisch": "Saugrohrklappen-Vakuumdose/Steller" },
+        "P2463": { "text": "VAG: DPF Rußgehalt/Asche zu hoch", "typ": "DPF", "typisch": "Regeneration pruefen, Aschewert, ggf. DPFwechsel" },
+        "P0401": { "text": "VAG:AGR Durchfluss unzureichend", "typ": "EGR" },
+        "P2263": { "text": "VAG: Ladedruckregelung Abweichung", "typ": "Turbo" },
+        "P310B": { "text": "VAG: Niederdruck-Kraftstoffpumpe foerdert unregelmaessig", "typ": "Kraftstoff" },
+        "P2019": { "text": "VAG: Saugrohrklappe Steller Bank 1", "typ": "Ansaugung" },
+        "P1570": { "text": "VAG: Zuendedrosselung Motorsteuergerät gesperrt (Wegfahrsperre)", "typ": "Elektrik" },
+        "P17BF": { "text": "VAG: DSG DQ200 Hydrostau/Druckfehler (P17BF beruechtigt)", "typ": "DSG", "typisch": "Mechatronik-Druck pruefen" },
+        "P189C": { "text": "VAG: DSG Mechatronik Druckregler", "typ": "DSG" }
+      }
+    },
+    "mercedes": {
+      "brand": "Mercedes-Benz",
+      "codes": {
+        "P203B": { "text": "MB: Abgaskuehler-Pruefventil", "typ": "Abgas" },
+        "P2453": { "text": "MB: DPF Drucksensor", "typ": "DPF" },
+        "P2463": { "text": "MB: DPF Asche gesaettigt", "typ": "DPF" },
+        "P0405": { "text": "MB:AGR-Sensor A niedrig", "typ": "EGR" },
+        "P0016": { "text": "MB: Steuerkette Nocken/Kurbel Korrelation (M271: Kette!)", "typ": "Steuertrieb" }
+      }
+    },
+    "opel": {
+      "brand": "Opel",
+      "codes": {
+        "P16B0": { "text": "Opel: Ladeluftkuehler-Wasser im System", "typ": "Aufladung", "typisch": "A14NET: LLK-Wasser-Einlass pruefen" },
+        "P019B": { "text": "Opel: Zuendspulen-Versorgung", "typ": "Zuendung" }
+      }
+    }
+  }
+}
