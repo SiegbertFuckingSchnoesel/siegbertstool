@@ -1,13 +1,13 @@
 # ⚙ S!ΞGßΞЯTST00L 🔧 — private Werkstatt- und Fahrzeug-Wissensdatenbank
 
-**App:** https://kfz.schmapfel.app (Browser-Variante, kein Login)
+**App:** https://sgbrtstl.schmapfel.app (Browser-Variante, kein Login, kein Cloudflare Access)
+**Alternativ:** https://kfz.schmapfel.app (ebenfalls ohne Login)
 **LAN/Host-Zugriff:** http://192.168.1.10:5100 (vollständiger Funktionsumfang inkl. OBD/Dongle)
-**Hinweis:** sgbrtstl.schmapfel.app hat noch Cloudflare Access davor; für login-freien Zugang kfz.schmapfel.app nutzen.
 
 **Zugriffsklassen (bewusst getrennt):**
 | Client | Zugang | OBD/Dongle |
 |---|---|---|
-| Browser über kfz.schmapfel.app | kein Login | ❌ gesperrt (Host-Gate) |
+| Browser über sgbrtstl.schmapfel.app / kfz.schmapfel.app | kein Login | ❌ gesperrt (Host-Gate) |
 | Browser/Programm im LAN | direkt :5100 | ✅ |
 | Native Apps (spätere Wrapper) | X-KFZ-Host-Key | ✅ |
 | Worker | X-KFZ-Worker-Key | (nur Jobs) |
